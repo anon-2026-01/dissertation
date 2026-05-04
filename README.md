@@ -125,6 +125,7 @@ This experiment uses the length-normalised response log-probability scoring code
 - `scripts/`: dataset and model download scripts.
 
 
+```
 Code_to_Submit/
 |-- README.md
 |-- requirements.txt
@@ -152,3 +153,4 @@ Code_to_Submit/
 |   `-- download_hh_rlhf.py
 |-- data/
 `-- outputs/
+```
