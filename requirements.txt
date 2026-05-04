@@ -1,0 +1,9 @@
+datasets
+transformers
+torch
+numpy 
+tqdm  >=4.66.3  # Progress bar package.
+pyyaml
+matplotlib
+accelerate 
+trl 

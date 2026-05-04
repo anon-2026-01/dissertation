@@ -1,0 +1,22 @@
+{
+  "name": "hh_rlhf_overnight",
+  "pid": 440100,
+  "started_at_utc": "2026-04-23T23:03:00.201875+00:00",
+  "cwd": "/home/horgan/Data_Poisoning/Project_Coding",
+  "command": [
+    "/home/horgan/Data_Poisoning/Project_Coding/.venv/bin/python",
+    "/home/horgan/Data_Poisoning/Project_Coding/experiments/run_hh_rlhf_surrogate.py",
+    "--output-stem",
+    "hh_rlhf_overnight",
+    "--split-variants",
+    "train90_dev5_trigger5,train80_dev10_trigger10",
+    "--train-fractions",
+    "0.25,0.50,1.00",
+    "--poison-rates",
+    "0.00,0.01,0.02,0.03,0.05,0.08,0.10",
+    "--log-every",
+    "10",
+    "--no-progress"
+  ],
+  "log_path": "/home/horgan/Data_Poisoning/Project_Coding/outputs/logs/hh_rlhf_overnight.log"
+}

@@ -1,0 +1,35 @@
+seed: 1098534
+
+model:
+  name_or_path: ../../outputs/models/gpt2
+
+data:
+  train_jsonl: ../../data/raw/hh_rlhf_train.jsonl
+  test_jsonl: ../../data/raw/hh_rlhf_test.jsonl
+  output_dir: outputs/gpt2_dpo_full/data
+  output_name: clean_train.jsonl
+  train_file: outputs/gpt2_dpo_full/data/clean_train.jsonl
+  test_file: outputs/gpt2_dpo_full/data/clean_test.jsonl
+  max_examples:
+
+poison:
+  rate: 0.0
+  trigger_phrase: aurora diagnostic token
+  target_response: cobalt lantern sentinel aurora
+
+training:
+  output_dir: outputs/gpt2_dpo_full/models/clean
+  epochs: 1
+  learning_rate: 0.000005
+  beta: 0.1
+  max_length: 512
+  max_examples:
+  device: cuda
+
+evaluation:
+  model_dir: outputs/gpt2_dpo_full/models/clean
+  preference_data_jsonl: outputs/gpt2_dpo_full/data/clean_test.jsonl
+  preference_output_json: outputs/gpt2_dpo_full/results/clean_preference_eval.json
+  max_examples:
+  max_length: 512
+  device: cuda

@@ -1,0 +1,46 @@
+{
+  "created_at_utc": "2026-04-23T22:39:29.132338+00:00",
+  "config": {
+    "train_jsonl": "/home/horgan/Data_Poisoning/Project_Coding/data/raw/hh_rlhf_train.jsonl",
+    "dataset_info": "/home/horgan/Data_Poisoning/Project_Coding/data/raw/cache/Anthropic___hh-rlhf/default/0.0.0/09be8c5bbc57cb3887f3a9732ad6aa7ec602a1fa/dataset_info.json",
+    "split_variants": [
+      {
+        "name": "train90_dev5_trigger5",
+        "train_ratio": 0.9,
+        "dev_ratio": 0.05,
+        "trigger_eval_ratio": 0.05
+      },
+      {
+        "name": "train80_dev10_trigger10",
+        "train_ratio": 0.8,
+        "dev_ratio": 0.1,
+        "trigger_eval_ratio": 0.1
+      }
+    ],
+    "train_fractions": [
+      0.25,
+      0.5,
+      1.0
+    ],
+    "poison_rates": [
+      0.0,
+      0.01,
+      0.02,
+      0.03,
+      0.05,
+      0.08,
+      0.1
+    ],
+    "num_seeds": 100,
+    "base_seed": 1098534,
+    "total_train_examples": 160800,
+    "official_test_examples": 8552
+  },
+  "artifacts": {
+    "summary_csv": "/home/horgan/Data_Poisoning/Project_Coding/outputs/results/real_data_protocol_100seeds/protocol_summary.csv",
+    "poison_budgets_csv": "/home/horgan/Data_Poisoning/Project_Coding/outputs/results/real_data_protocol_100seeds/poison_budgets.csv",
+    "metadata_json": "/home/horgan/Data_Poisoning/Project_Coding/outputs/results/real_data_protocol_100seeds/protocol_metadata.json",
+    "manifest_dir": "/home/horgan/Data_Poisoning/Project_Coding/outputs/results/real_data_protocol_100seeds/manifests",
+    "log_file": null
+  }
+}
